@@ -5,6 +5,8 @@
 > A modern, responsive e-commerce bookstore website developed using **HTML5, CSS3, Bootstrap 5, and JavaScript**. This project was created as part of my **InternPE Web Development Internship** to strengthen my front-end development skills by designing a complete online bookstore with a focus on clean UI/UX, responsiveness, and user experience.
 
 ---
+# Link to the site. (https://tanishqsaxenadev.github.io/InternPE_Internship_Project_2-E-CommerceSite/)
+---
 
 ## 📖 About the Project
 
